@@ -1,4 +1,4 @@
-FROM php:8.4.27-cli-alpine3.23@sha256:05aa2edde7c3f828fef15b2508edfbac334dda7e1070de56d86a8b2c40b116a6 AS build
+FROM php:8.4.27-cli-alpine3.23@sha256:396f7daf51a4902af9e72e9e017727b33dc2bd96d42d94e9acf6c8729bddb40b AS build
 
 RUN apk add --no-cache ca-certificates curl jo zip unzip
 
@@ -23,7 +23,7 @@ RUN mv "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini" \
         COMPOSER_ALLOW_SUPERUSER=1 \
         composer install --no-cache --no-dev --no-interaction --no-progress
 
-FROM php:8.4.27-cli-alpine3.23@sha256:05aa2edde7c3f828fef15b2508edfbac334dda7e1070de56d86a8b2c40b116a6
+FROM php:8.4.27-cli-alpine3.23@sha256:396f7daf51a4902af9e72e9e017727b33dc2bd96d42d94e9acf6c8729bddb40b
 
 COPY --from=build /usr/bin/jo /usr/bin/jo
 COPY --from=build /usr/local/lib/php/extensions /usr/local/lib/php/extensions
