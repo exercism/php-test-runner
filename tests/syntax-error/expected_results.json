@@ -1,1 +1,1 @@
-{"version":3,"status":"error","message":"PHP Parse error:  syntax error, unexpected token \"@\", expecting \"(\" in Leap.php on line 5","tests":[]}
+{"features":{"tests":["results_per_test","task_ids"]},"status":"error","message":"PHP Parse error:  syntax error, unexpected token \"@\", expecting \"(\" in Leap.php on line 5","tests":[]}
