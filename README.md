@@ -32,6 +32,22 @@ This is what runs inside the production Docker image when students submit their 
 In `./tests/` are golden tests to verify that the test runner behaves as expected.
 The CI uses `bin/run-tests.sh` to execute them in the Docker image.
 
+### Features
+
+Every `results.json` has a `features` key, which lists the features supported by this test runner.
+It takes the place of the `version` key.
+
+```json
+"features": {
+  "tests": ["results_per_test", "task_ids"]
+}
+```
+
+| Feature | Meaning |
+|---|---|
+| `tests.results_per_test` | `results.json` has a result for each test. |
+| `tests.task_ids` | Each test result has a `task_id` when the exercise has tasks. |
+
 ### Running tests locally
 
 Recommended to easily test new test cases during development.

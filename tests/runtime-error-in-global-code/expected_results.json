@@ -1,1 +1,1 @@
-{"version":3,"status":"error","tests":[],"message":"TypeError: helloWorld(): Argument #1 ($value) must be of type int, string given, called in HelloWorld.php on line 11\n\nHelloWorld.php:5\nHelloWorld.php:11\nHelloWorldTest.php:9"}
+{"features":{"tests":["results_per_test","task_ids"]},"status":"error","tests":[],"message":"TypeError: helloWorld(): Argument #1 ($value) must be of type int, string given, called in HelloWorld.php on line 11\n\nHelloWorld.php:5\nHelloWorld.php:11\nHelloWorldTest.php:9"}

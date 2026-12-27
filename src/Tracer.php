@@ -43,15 +43,17 @@ final class Tracer implements TracerInterface
     /** Enable to pretty print result JSON */
     private const bool DEBUG_PRETTY_JSON = false;
 
+    private const array FEATURES = ['tests' => ['results_per_test', 'task_ids']];
+
     /**
      * Represents the result of the test run for Exercism
      *
      * @see https://exercism.org/docs/building/tooling/test-runners/interface#h-top-level
      *
-     * @var array{version: int, status: string, tests: list<Result>, message?: string}
+     * @var array{features: array{tests: list<string>}, status: string, tests: list<Result>, message?: string}
      */
     private array $result = [
-        'version' => 3,
+        'features' => self::FEATURES,
         'status' => 'pass', // 'pass', 'fail', 'error'
         'tests' => [], // internally uses `Result`
         // 'message' => '', // added, when 'status' === 'error'
